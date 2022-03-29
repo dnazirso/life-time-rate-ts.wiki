@@ -1,11 +1,13 @@
 # Welcome to the life-time-rate wiki!
 
-[Epression de besoin](https://github.com/dnazirso/life-time-rate/wiki/Epression)
+## [Guidelines](https://github.com/dnazirso/life-time-rate/wiki/Guidelines)
 
-[Cahier des charges](https://github.com/dnazirso/life-time-rate/wiki/Cahier)
+## [Conceptions Techniques](https://github.com/dnazirso/life-time-rate/wiki/Conception)
 
-[Spécifications](https://github.com/dnazirso/life-time-rate/wiki/Spec)
+---
 
-[Conceptions Techniques](https://github.com/dnazirso/life-time-rate/wiki/Conception)
+- [Epression de besoin](https://github.com/dnazirso/life-time-rate/wiki/Epression)
 
-[Guidelines](https://github.com/dnazirso/life-time-rate/wiki/Guidelines)
+- [Cahier des charges](https://github.com/dnazirso/life-time-rate/wiki/Cahier)
+
+- [Spécifications](https://github.com/dnazirso/life-time-rate/wiki/Spec)
