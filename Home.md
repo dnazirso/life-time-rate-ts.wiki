@@ -6,7 +6,7 @@
 
 ---
 
-- [Epression de besoin](https://github.com/dnazirso/life-time-rate/wiki/Epression)
+- [Expression de besoin](https://github.com/dnazirso/life-time-rate/wiki/Epression)
 
 - [Cahier des charges](https://github.com/dnazirso/life-time-rate/wiki/Cahier)
 
