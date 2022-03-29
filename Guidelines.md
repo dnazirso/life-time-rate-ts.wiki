@@ -7,7 +7,7 @@
     - Maquette
 - Le code
     - Respect la structure de dossier (clean code)
-    - Test de chaque parties
+    - Test unitaire de chaque parties
         - infra
         - core
         - ui
