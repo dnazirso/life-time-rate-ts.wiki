@@ -17,3 +17,14 @@ export type Note = {
   joy: number;
 };
 ```
+`/src/core/Store/yearsSlice.ts`
+```ts
+import { Note } from "./weeksSlice";
+...
+export type Year = {
+  age: number;
+  date: number;
+  joy: number;
+  notes: Note[];
+};
+```
