@@ -13,11 +13,11 @@
         - ui
     - SOLID / DRY / YAGNI / KISS
         - SOLID :
-        - Single (responsibility)
-        - Open (open/close)
-        - Liskov (cherche sur wikipedia)
-        - Interface
-        - Dependency injection
+           - Single (responsibility)
+           - Open (open/close)
+           - Liskov (cherche sur wikipedia)
+           - Interface
+           - Dependency injection
         - DRY : Don’t repeat Yourself ( no copier-coller pliz )
         - KISS : Fonction simple facile à tester
         - YAGNI : Ce dont vous n’avez point besoin, vous ne le soumettez pas
