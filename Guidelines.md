@@ -2,6 +2,7 @@
 
 - Rédaction de la CT
     - une nouvelle page dans [Conception](https://github.com/dnazirso/life-time-rate/wiki/Conception)
+    - mettre le lien de la ct en commentaire dans l'issue
     - Description de l’objectif
     - Diagramme de séquence (si besoin)
     - Les objets manipulés
