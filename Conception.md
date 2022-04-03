@@ -7,6 +7,7 @@
 [Sauvegarder une note](https://github.com/dnazirso/life-time-rate/wiki/Sauvegarder-une-Note)
 
 [Sauvegarder une image](https://github.com/dnazirso/life-time-rate/wiki/Sauvegarder-une-image)
+
 ---
 
 # Stack Technique
