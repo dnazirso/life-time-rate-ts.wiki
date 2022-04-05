@@ -2,20 +2,22 @@
 
 ## Stockage
 
-On stocke l'image dans une variable. Lorsque la base de données sera mise en place, on stockera les données de la variable dans la base.
+Lors du clique sur le bouton upload, qui fait appel à un setter qui stocke le fichier dans une variable nommé "image" . 
+Lorsque la base de données sera mise en place, on stockera les données de la variable dans la base.
 
 ## Format
 
-On crée un nouveau slice imageUploadSlice.ts pour manipuler notre image:
+
 ```ts
-const imgUploadSlice = createSlice({
-  name: "imgFile",
-  initialState,
-  reducers: {
-    setImg: (state, { payload }: { payload: string }) => {
-      state.img = payload;
-    },
-  },
-});
+
+const [image, setImage] = useState<Object>();
+
+[...]
+
+onChange={(event: React.ChangeEvent<HTMLInputElement>) => {
+                  if (event.target.files){
+                    console.log(typeof(event.target.files[0]), event.target.files[0] );
+                    setImage(event.target.files[0])
+                  }
+         }}
 ```
-Puis à chaque click sur le bouton Upload. On fait appel à notre setter qui stockera les données de l'image dans notre variable
